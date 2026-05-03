@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Payroll Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-content">
+      <img src="https://www.bridgelabz.com/assets/images/BridgeLabz%20New%20Logo.svg" alt="BridgeLabz Logo" />
+      <div>
+        <span class="emp-text">EMPLOYEE</span><br />
+        <span class="emp-text emp-payroll">PAYROLL</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="form-container">
+    <form class="form" action="#" onsubmit="save(event)" onreset="resetForm()">
+      <h1 class="form-title">Employee Payroll Form</h1>
+
+      <div class="form-row">
+        <label>Name</label>
+        <div class="input-box">
+          <input type="text" id="name" class="input" placeholder="Enter your name" />
+          <error-output class="text-error"></error-output>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Profile Image</label>
+        <label class="option"><input type="radio" name="profile" value="profile1" /> Profile 1</label>
+        <label class="option"><input type="radio" name="profile" value="profile2" /> Profile 2</label>
+      </div>
+
+      <div class="form-row">
+        <label>Gender</label>
+        <label class="option"><input type="radio" name="gender" value="Male" /> Male</label>
+        <label class="option"><input type="radio" name="gender" value="Female" /> Female</label>
+      </div>
+
+      <div class="form-row">
+        <label>Department</label>
+        <label class="option"><input type="checkbox" name="department" value="HR" /> HR</label>
+        <label class="option"><input type="checkbox" name="department" value="Sales" /> Sales</label>
+        <label class="option"><input type="checkbox" name="department" value="Finance" /> Finance</label>
+        <label class="option"><input type="checkbox" name="department" value="Engineer" /> Engineer</label>
+      </div>
+
+      <div class="form-row">
+        <label>Salary</label>
+        <input type="range" id="salary" min="10000" max="50000" value="30000" />
+        <output class="salary-output">30000</output>
+      </div>
+
+      <div class="form-row">
+        <label>Start Date</label>
+        <select id="day">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="10">10</option>
+          <option value="15">15</option>
+          <option value="20">20</option>
+          <option value="25">25</option>
+          <option value="30">30</option>
+        </select>
+
+        <select id="month">
+          <option value="Jan">Jan</option>
+          <option value="Feb">Feb</option>
+          <option value="Mar">Mar</option>
+          <option value="Apr">Apr</option>
+          <option value="May">May</option>
+          <option value="Jun">Jun</option>
+          <option value="Jul">Jul</option>
+          <option value="Aug">Aug</option>
+          <option value="Sep">Sep</option>
+          <option value="Oct">Oct</option>
+          <option value="Nov">Nov</option>
+          <option value="Dec">Dec</option>
+        </select>
+
+        <select id="year">
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+        </select>
+
+        <error-output class="date-error"></error-output>
+      </div>
+
+      <div class="form-row">
+        <label>Notes</label>
+        <textarea id="notes" class="input"></textarea>
+      </div>
+
+      <div class="button-row">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="site_properties.js"></script>
+  <script src="utility.js"></script>
+  <script src="EmployeePayrollData.js"></script>
+  <script src="payroll_form.js"></script>
+</body>
+</html>
