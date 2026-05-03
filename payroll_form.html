@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Payroll Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-content">
+      <img src="https://www.bridgelabz.com/assets/images/BridgeLabz%20New%20Logo.svg" alt="BridgeLabz Logo" />
+      <div>
+        <span class="emp-text">EMPLOYEE</span><br />
+        <span class="emp-text emp-payroll">PAYROLL</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="form-container">
+    <form class="form">
+      <h1 class="form-title">Employee Payroll Form</h1>
+
+      <div class="form-row">
+        <label>Name</label>
+        <input type="text" id="name" class="input" placeholder="Enter your name" />
+      </div>
+
+      <div class="form-row">
+        <label>Gender</label>
+        <label class="option"><input type="radio" name="gender" value="Male" /> Male</label>
+        <label class="option"><input type="radio" name="gender" value="Female" /> Female</label>
+      </div>
+
+      <div class="form-row">
+        <label>Department</label>
+        <label class="option"><input type="checkbox" name="department" value="HR" /> HR</label>
+        <label class="option"><input type="checkbox" name="department" value="Sales" /> Sales</label>
+        <label class="option"><input type="checkbox" name="department" value="Finance" /> Finance</label>
+        <label class="option"><input type="checkbox" name="department" value="Engineer" /> Engineer</label>
+      </div>
+
+      <div class="form-row">
+        <label>Salary</label>
+        <input type="range" id="salary" min="10000" max="50000" value="30000" />
+        <output class="salary-output">30000</output>
+      </div>
+
+      <div class="form-row">
+        <label>Start Date</label>
+        <input type="date" id="startDate" class="input" />
+      </div>
+
+      <div class="form-row">
+        <label>Notes</label>
+        <textarea id="notes" class="input"></textarea>
+      </div>
+
+      <div class="button-row">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
