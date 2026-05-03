@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Employee Payroll Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-content">
+      <img src="https://www.bridgelabz.com/assets/images/BridgeLabz%20New%20Logo.svg" alt="Logo" />
+      <div>
+        <span class="emp-text">EMPLOYEE</span><br />
+        <span class="emp-text emp-payroll">PAYROLL</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <div class="header-content">
+      <div class="emp-detail-text">
+        Employee Details
+        <span class="emp-count">0</span>
+      </div>
+
+      <a href="payroll_form.html" class="add-button">+ Add Employee</a>
+    </div>
+
+    <div class="table-main">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th>Start Date</th>
+          </tr>
+        </thead>
+
+        <tbody id="table-display"></tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script src="utility.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
